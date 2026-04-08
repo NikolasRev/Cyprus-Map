@@ -2,7 +2,7 @@
 
 import React from "react";
 import { Card } from "@/components/ui/card";
-import { Map as MapIcon, Globe, MapPin } from "lucide-react";
+import { Map as MapIcon } from "lucide-react";
 
 const Index = () => {
   return (
@@ -36,24 +36,6 @@ const Index = () => {
               />
             </div>
           </Card>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
-             {[
-               { icon: Globe, title: "Interactive Views", desc: "Zoom and pan to explore specific regions in high detail." },
-               { icon: MapPin, title: "Point Details", desc: "Click on any pin to view descriptions and associated media." },
-               { icon: MapIcon, title: "Live Updates", desc: "The map is synced directly from Google My Maps cloud storage." }
-             ].map((item, i) => (
-               <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 backdrop-blur-sm border border-white/50 shadow-sm transition-all hover:shadow-md">
-                 <div className="p-2.5 bg-indigo-50 rounded-xl text-indigo-600 shrink-0">
-                   <item.icon className="w-5 h-5" />
-                 </div>
-                 <div>
-                   <h3 className="text-sm font-bold text-indigo-950 mb-1">{item.title}</h3>
-                   <p className="text-xs text-slate-500 leading-relaxed">{item.desc}</p>
-                 </div>
-               </div>
-             ))}
-          </div>
         </div>
       </main>
     </div>
