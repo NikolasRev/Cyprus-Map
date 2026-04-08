@@ -17,7 +17,7 @@ const Index = () => {
               <MapIcon className="w-8 h-8" />
             </div>
             <h1 className="text-4xl font-bold tracking-tight text-indigo-950 sm:text-5xl">
-              Explorer's Map
+              Government Housing Scheme
             </h1>
             <p className="text-lg text-slate-500 max-w-2xl">
               An interactive visualization of key points of interest. Navigate through the custom markers below to explore the data.
