@@ -1,12 +1,43 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Map as MapIcon, ExternalLink, AlertCircle, Info, Mail } from "lucide-react";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
+
+type Language = "en" | "el";
+
+const translations = {
+  en: {
+    title: "Government Housing Scheme",
+    description: "This interactive map identifies the eligible geographical areas and communities under the Housing Scheme for the Revitalization of Mountainous, Buffer Zone, and Disadvantaged Areas (6th Edition). Each pinpoint marks a location where applicants may be eligible for financial assistance.",
+    disclaimerTitle: "Important Disclaimer",
+    disclaimerText: "This map is an unofficial visual aid created for convenience. While every effort is made to keep it accurate, eligibility and boundaries are subject to change by the authorities. Users must double-check their specific plot and eligibility criteria on the official government website before making financial decisions.",
+    sourceTitle: "Official Source & Guidelines",
+    sourceText: "For official documents, income criteria, and application forms, visit the Ministry of Interior website:",
+    sourceButton: "Visit Ministry of Interior Website",
+    contactText: "In case you found a mistake please contact me",
+  },
+  el: {
+    title: "Στεγαστικό Σχέδιο Κυβέρνησης",
+    description: "Αυτός ο διαδραστικός χάρτης προσδιορίζει τις επιλέξιμες γεωγραφικές περιοχές και κοινότητες στο πλαίσιο του Στεγαστικού Σχεδίου Αναζωογόνησης Ορεινών, Ακριτικών και Μειονεκτικών Περιοχών (6η Έκδοση). Κάθε σημείο σηματοδοτεί μια τοποθεσία όπου οι αιτούντες ενδέχεται να δικαιούνται οικονομική βοήθεια.",
+    disclaimerTitle: "Σημαντική Αποποίηση Ευθύνης",
+    disclaimerText: "Αυτός ο χάρτης είναι ένα ανεπίσημο οπτικό βοήθημα που δημιουργήθηκε για ευκολία. Παρόλο που καταβάλλεται κάθε προσπάθεια για την ακρίβεια, η επιλεξιμότητα και τα όρια υπόκεινται σε αλλαγές από τις αρχές. Οι χρήστες πρέπει να ελέγχουν ξανά το συγκεκριμένο τεμάχιο και τα κριτήρια επιλεξιμότητάς τους στην επίσημη κυβερνητική ιστοσελίδα πριν λάβουν οικονομικές αποφάσεις.",
+    sourceTitle: "Επίσημη Πηγή & Οδηγίες",
+    sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερικών:",
+    sourceButton: "Επισκεφθείτε την Ιστοσελίδα του Υπουργείου Εσωτερικών",
+    contactText: "Σε περίπτωση που βρήκατε κάποιο λάθος παρακαλώ επικοινωνήστε μαζί μου",
+  }
+};
 
 const Index = () => {
+  const [lang, setLang] = useState<Language>("en");
+  const t = translations[lang];
+
   return (
-    <div className="min-h-screen bg-[#fafbfc] text-slate-900 font-sans selection:bg-indigo-100 selection:text-indigo-900 overflow-hidden">
+    <div className="min-h-screen bg-[#fafbfc] text-slate-900 font-sans selection:bg-indigo-100 selection:text-indigo-900 overflow-x-hidden">
+      <LanguageSwitcher currentLang={lang} onLanguageChange={setLang} />
+
       {/* Decorative background elements */}
       <div className="fixed -top-24 -left-24 w-96 h-96 bg-indigo-50 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse pointer-events-none" />
       <div className="fixed top-1/2 -right-32 w-80 h-80 bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse delay-700 pointer-events-none" />
@@ -17,11 +48,11 @@ const Index = () => {
             <div className="p-3 bg-indigo-50 rounded-2xl text-indigo-600 mb-2">
               <MapIcon className="w-8 h-8" />
             </div>
-            <h1 className="text-4xl font-bold tracking-tight text-indigo-950 sm:text-5xl">
-              Government Housing Scheme
+            <h1 className="text-3xl font-bold tracking-tight text-indigo-950 sm:text-5xl">
+              {t.title}
             </h1>
             <p className="text-lg text-slate-500 max-w-2xl">
-              This interactive map identifies the eligible geographical areas and communities under the Housing Scheme for the Revitalization of Mountainous, Buffer Zone, and Disadvantaged Areas (6th Edition). Each pinpoint marks a location where applicants may be eligible for financial assistance.
+              {t.description}
             </p>
           </div>
 
@@ -42,10 +73,10 @@ const Index = () => {
             <div className="space-y-4 p-6 rounded-3xl bg-red-50/50 border border-red-100 backdrop-blur-sm">
               <div className="flex items-center gap-3 text-red-600">
                 <AlertCircle className="w-5 h-5" />
-                <h2 className="font-bold uppercase tracking-wider text-sm">Important Disclaimer</h2>
+                <h2 className="font-bold uppercase tracking-wider text-sm">{t.disclaimerTitle}</h2>
               </div>
               <p className="text-sm text-slate-700 leading-relaxed italic font-medium">
-                This map is an unofficial visual aid created for convenience. While every effort is made to keep it accurate, eligibility and boundaries are subject to change by the authorities. Users must double-check their specific plot and eligibility criteria on the official government website before making financial decisions.
+                {t.disclaimerText}
               </p>
             </div>
 
@@ -53,10 +84,10 @@ const Index = () => {
             <div className="space-y-4 p-6 rounded-3xl bg-indigo-50/50 border border-indigo-100 backdrop-blur-sm">
               <div className="flex items-center gap-3 text-indigo-700">
                 <Info className="w-5 h-5" />
-                <h2 className="font-bold uppercase tracking-wider text-sm">Official Source & Guidelines</h2>
+                <h2 className="font-bold uppercase tracking-wider text-sm">{t.sourceTitle}</h2>
               </div>
               <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                For official documents, income criteria, and application forms, visit the Ministry of Interior website:
+                {t.sourceText}
               </p>
               <a 
                 href="https://www.gov.cy/moi/documents/nea-eniaia-stegastiki-politiki/stegastiko-schedio-anazoogonisis-oreinon-akritikon-kai-meionektikon-periochon/"
@@ -64,7 +95,7 @@ const Index = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-indigo-600 hover:text-indigo-800 font-medium text-sm transition-colors group"
               >
-                Visit Ministry of Interior Website
+                {t.sourceButton}
                 <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
@@ -76,7 +107,7 @@ const Index = () => {
               className="flex items-center gap-2 px-6 py-3 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-all text-sm font-medium"
             >
               <Mail className="w-4 h-4" />
-              In case you found a mistake please contact me
+              {t.contactText}
             </a>
           </div>
         </div>
