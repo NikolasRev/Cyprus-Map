@@ -39,12 +39,12 @@ const Index = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
             {/* Disclaimer Section */}
-            <div className="space-y-4 p-6 rounded-3xl bg-amber-50/50 border border-amber-100 backdrop-blur-sm">
-              <div className="flex items-center gap-3 text-amber-700">
+            <div className="space-y-4 p-6 rounded-3xl bg-red-50/50 border border-red-100 backdrop-blur-sm">
+              <div className="flex items-center gap-3 text-red-600">
                 <AlertCircle className="w-5 h-5" />
                 <h2 className="font-bold uppercase tracking-wider text-sm">Important Disclaimer</h2>
               </div>
-              <p className="text-sm text-slate-600 leading-relaxed italic">
+              <p className="text-sm text-slate-700 leading-relaxed italic font-medium">
                 This map is an unofficial visual aid created for convenience. While every effort is made to keep it accurate, eligibility and boundaries are subject to change by the authorities. Users must double-check their specific plot and eligibility criteria on the official government website before making financial decisions.
               </p>
             </div>
