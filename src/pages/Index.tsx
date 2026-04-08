@@ -20,7 +20,7 @@ const Index = () => {
               Government Housing Scheme
             </h1>
             <p className="text-lg text-slate-500 max-w-2xl">
-              An interactive visualization of key points of interest. Navigate through the custom markers below to explore the data.
+              This interactive map identifies the eligible geographical areas and communities under the Housing Scheme for the Revitalization of Mountainous, Buffer Zone, and Disadvantaged Areas (6th Edition). Each pinpoint marks a location where applicants may be eligible for financial assistance
             </p>
           </div>
 
