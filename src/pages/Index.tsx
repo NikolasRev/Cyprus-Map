@@ -1,5 +1,6 @@
+"use client";
+
 import React from "react";
-import { MadeWithDyad } from "@/components/made-with-dyad";
 import { Card } from "@/components/ui/card";
 import { Map as MapIcon, Globe, MapPin } from "lucide-react";
 
@@ -55,10 +56,6 @@ const Index = () => {
           </div>
         </div>
       </main>
-
-      <div className="fixed bottom-6 right-6 z-[2000]">
-        <MadeWithDyad />
-      </div>
     </div>
   );
 };
