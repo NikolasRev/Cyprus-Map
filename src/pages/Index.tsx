@@ -16,7 +16,7 @@ const translations = {
     sourceTitle: "Official Source & Guidelines",
     sourceText: "For official documents, income criteria, and application forms, visit the Ministry of Interior website:",
     sourceButton: "Visit Ministry of Interior Website",
-    contactText: "In case you found a mistake please contact me",
+    contactText: "For questions or corrections, please consult the official authorities.",
   },
   el: {
     title: "Στεγαστικό Σχέδιο Κυβέρνησης",
@@ -26,7 +26,7 @@ const translations = {
     sourceTitle: "Επίσημη Πηγή & Οδηγίες",
     sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερικών:",
     sourceButton: "Επισκεφθείτε την Ιστοσελίδα του Υπουργείου Εσωτερικών",
-    contactText: "Σε περίπτωση που βρήκατε κάποιο λάθος παρακαλώ επικοινωνήστε μαζί μου",
+    contactText: "Για ερωτήσεις ή διορθώσεις, παρακαλούμε συμβουλευτείτε τις επίσημες αρχές.",
   }
 };
 
@@ -64,6 +64,7 @@ const Index = () => {
                 allowFullScreen
                 loading="lazy"
                 title="Google My Maps Embed"
+                sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
               />
             </div>
           </Card>
@@ -102,13 +103,10 @@ const Index = () => {
           </div>
 
           <div className="flex justify-center pt-4">
-            <a 
-              href="mailto:support@example.com" 
-              className="flex items-center gap-2 px-6 py-3 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-all text-sm font-medium"
-            >
-              <Mail className="w-4 h-4" />
+            <div className="flex items-center gap-2 px-6 py-3 rounded-full bg-slate-100 text-slate-600 text-sm font-medium">
+              <Info className="w-4 h-4" />
               {t.contactText}
-            </a>
+            </div>
           </div>
         </div>
       </main>
