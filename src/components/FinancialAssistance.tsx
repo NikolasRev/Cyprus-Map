@@ -98,12 +98,12 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                   <span className="text-sm font-bold text-slate-900">{category.amounts.couple}</span>
                 </div>
 
-                <div className={`flex items-center justify-between p-2.5 rounded-xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.01]`}>
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
                   <div className="flex items-center gap-2.5">
-                    <Sparkles className={`w-3.5 h-3.5 ${category.textColor}`} />
-                    <span className={`text-xs font-bold ${category.textColor}`}>{t.householdTypes.youngCouple}</span>
+                    <Sparkles className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.youngCouple}</span>
                   </div>
-                  <span className={`text-sm font-black ${category.textColor}`}>{category.amounts.youngCouple}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.youngCouple}</span>
                 </div>
 
                 <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
@@ -114,12 +114,12 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                   <span className="text-sm font-bold text-slate-900">{category.amounts.family}</span>
                 </div>
 
-                <div className={`flex items-center justify-between p-2.5 rounded-xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.01]`}>
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
                   <div className="flex items-center gap-2.5">
-                    <Baby className={`w-3.5 h-3.5 ${category.textColor}`} />
-                    <span className={`text-xs font-bold ${category.textColor}`}>{t.householdTypes.youngFamily}</span>
+                    <Baby className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.youngFamily}</span>
                   </div>
-                  <span className={`text-sm font-black ${category.textColor}`}>{category.amounts.youngFamily}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.youngFamily}</span>
                 </div>
 
                 <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">

@@ -74,9 +74,9 @@ const translations = {
     householdTypes: {
       single: "Single Person",
       couple: "Couple",
-      youngCouple: "Young Couple (At least one member < 41)",
+      youngCouple: "Young Couple (At least one member under 41)",
       family: "Family with Children (Incl. Single-parent)",
-      youngFamily: "Young Family with Children (At least one member < 41)",
+      youngFamily: "Young Family with Children (At least one member under 41)",
       family5: "Family of 6 (Incl. Single-parent)",
       family7: "Family of 7+ (Incl. Single-parent)",
     }
@@ -87,7 +87,7 @@ const translations = {
     disclaimerTitle: "Σημαντική Αποποίηση Ευθύνης",
     disclaimerText: "Αυτός ο χάρτης είναι ένα ανεπίσημο οπτικό βοήθημα που δημιουργήθηκε για ευκολία. Παρόλο που καταβάλλεται κάθε προσπάθεια για την ακρίβεια, η επιλεξιμότητα και τα όρια υπόκεινται σε αλλαγές από τις αρχές. Οι χρήστες πρέπει να ελέγχουν ξανά το συγκεκριμένο τεμάχιο και τα κριτήρια επιλεξιμότητάς τους στην επίσημη κυβερνητική ιστοσελίδα πριν λάβουν οικονομικές αποφάσεις.",
     sourceTitle: "Επίσημη Πηγή & Οδηγίες",
-    sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερικών:",
+    sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερρων:",
     sourceButton: "Επισκεφθείτε την Ιστοσελίδα του Υπουργείου Εσωτερικών",
     aidTitle: "Ποσά Οικονομικής Βοήθειας",
     aidSubTitle: "Οι χορηγίες βασίζονται στην κατηγορία της περιοχής και το μέγεθος του νοικοκυριού.",
@@ -146,9 +146,9 @@ const translations = {
     householdTypes: {
       single: "Μονήρες Άτομο",
       couple: "Ζεύγος",
-      youngCouple: "Νεαρό Ζεύγος (τουλάχιστον ένα μέλος < 41)",
+      youngCouple: "Νεαρό Ζεύγος (τουλάχιστον ένα μέλος κάτω των 41)",
       family: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
-      youngFamily: "Νεαρή Οικ. με Τέκνα (τουλάχιστον ένα μέλος < 41)",
+      youngFamily: "Νεαρή Οικ. με Τέκνα (τουλάχιστον ένα μέλος κάτω των 41)",
       family5: "Οικογένεια 6 ατόμων (Περιλαμβ. Μονογονεϊκής)",
       family7: "Οικογένεια 7+ ατόμων (Περιλαμβ. Μονογονεϊκής)",
     }
