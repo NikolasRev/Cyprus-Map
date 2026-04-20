@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Card } from "@/components/ui/card";
-import { Map as MapIcon, ExternalLink, AlertCircle, Info, Mail } from "lucide-react";
+import { Map as MapIcon, ExternalLink, AlertCircle, Info } from "lucide-react";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 type Language = "en" | "el";
@@ -16,7 +16,6 @@ const translations = {
     sourceTitle: "Official Source & Guidelines",
     sourceText: "For official documents, income criteria, and application forms, visit the Ministry of Interior website:",
     sourceButton: "Visit Ministry of Interior Website",
-    contactText: "For questions or corrections, please consult the official authorities.",
   },
   el: {
     title: "Στεγαστικό Σχέδιο Κυβέρνησης",
@@ -26,7 +25,6 @@ const translations = {
     sourceTitle: "Επίσημη Πηγή & Οδηγίες",
     sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερικών:",
     sourceButton: "Επισκεφθείτε την Ιστοσελίδα του Υπουργείου Εσωτερικών",
-    contactText: "Για ερωτήσεις ή διορθώσεις, παρακαλούμε συμβουλευτείτε τις επίσημες αρχές.",
   }
 };
 
@@ -99,13 +97,6 @@ const Index = () => {
                 {t.sourceButton}
                 <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
-            </div>
-          </div>
-
-          <div className="flex justify-center pt-4">
-            <div className="flex items-center gap-2 px-6 py-3 rounded-full bg-slate-100 text-slate-600 text-sm font-medium">
-              <Info className="w-4 h-4" />
-              {t.contactText}
             </div>
           </div>
         </div>
