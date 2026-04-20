@@ -31,6 +31,7 @@ const translations = {
         amounts: {
           single: "€20,000",
           couple: "€30,000",
+          youngCouple: "€45,000",
           family3: "€35,000",
           family4: "€40,000",
           family5: "€55,000",
@@ -45,6 +46,7 @@ const translations = {
         amounts: {
           single: "€25,000",
           couple: "€35,000",
+          youngCouple: "€50,000",
           family3: "€40,000",
           family4: "€50,000",
           family5: "€60,000",
@@ -59,6 +61,7 @@ const translations = {
         amounts: {
           single: "€35,000",
           couple: "€45,000",
+          youngCouple: "€60,000",
           family3: "€50,000",
           family4: "€60,000",
           family5: "€70,000",
@@ -68,6 +71,7 @@ const translations = {
     householdTypes: {
       single: "Single Person",
       couple: "Couple",
+      youngCouple: "Young Couple (At least one member < 41)",
       family3: "Family of 3",
       family4: "Family of 4",
       family5: "Family of 5+",
@@ -95,6 +99,7 @@ const translations = {
         amounts: {
           single: "€20,000",
           couple: "€30,000",
+          youngCouple: "€45,000",
           family3: "€35,000",
           family4: "€40,000",
           family5: "€55,000",
@@ -109,6 +114,7 @@ const translations = {
         amounts: {
           single: "€25,000",
           couple: "€35,000",
+          youngCouple: "€50,000",
           family3: "€40,000",
           family4: "€50,000",
           family5: "€60,000",
@@ -123,6 +129,7 @@ const translations = {
         amounts: {
           single: "€35,000",
           couple: "€45,000",
+          youngCouple: "€60,000",
           family3: "€50,000",
           family4: "€60,000",
           family5: "€70,000",
@@ -132,6 +139,7 @@ const translations = {
     householdTypes: {
       single: "Μονήρες Άτομο",
       couple: "Ζεύγος",
+      youngCouple: "Νεαρό Ζεύγος (τουλάχιστον ένα μέλος < 41)",
       family3: "Οικογένεια 3 ατόμων",
       family4: "Οικογένεια 4 ατόμων",
       family5: "Οικογένεια 5+ ατόμων",

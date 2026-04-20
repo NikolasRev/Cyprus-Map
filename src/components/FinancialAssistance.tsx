@@ -1,6 +1,6 @@
 import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Users, User, Wallet, Accessibility } from "lucide-react";
+import { Users, User, Wallet, Accessibility, Sparkles } from "lucide-react";
 
 interface CategoryData {
   title: string;
@@ -11,6 +11,7 @@ interface CategoryData {
   amounts: {
     single: string;
     couple: string;
+    youngCouple: string;
     family3: string;
     family4: string;
     family5: string;
@@ -31,6 +32,7 @@ interface FinancialAssistanceProps {
     householdTypes: {
       single: string;
       couple: string;
+      youngCouple: string;
       family3: string;
       family4: string;
       family5: string;
@@ -56,7 +58,7 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
         {categories.map((category, idx) => (
           <Card 
             key={idx} 
-            className="overflow-hidden border-none shadow-xl bg-white transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 group"
+            className="overflow-hidden border-none shadow-xl bg-white transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 group flex flex-col"
           >
             <div className={`h-3 ${category.color} w-full`} />
             <CardHeader className="space-y-1 pb-4">
@@ -74,8 +76,8 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                 </div>
               </div>
             </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="space-y-3">
+            <CardContent className="space-y-4 flex-grow">
+              <div className="space-y-2">
                 <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
                   <div className="flex items-center gap-3">
                     <User className="w-4 h-4 text-slate-400" />
@@ -83,6 +85,7 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                   </div>
                   <span className="font-bold text-slate-900">{category.amounts.single}</span>
                 </div>
+                
                 <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
                   <div className="flex items-center gap-3">
                     <Users className="w-4 h-4 text-slate-400" />
@@ -90,6 +93,16 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                   </div>
                   <span className="font-bold text-slate-900">{category.amounts.couple}</span>
                 </div>
+
+                {/* Young Couple Highlight */}
+                <div className={`flex items-center justify-between p-3 rounded-2xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.02]`}>
+                  <div className="flex items-center gap-3">
+                    <Sparkles className={`w-4 h-4 ${category.textColor}`} />
+                    <span className={`text-sm font-bold ${category.textColor}`}>{t.householdTypes.youngCouple}</span>
+                  </div>
+                  <span className={`font-black ${category.textColor}`}>{category.amounts.youngCouple}</span>
+                </div>
+
                 <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
                   <div className="flex items-center gap-3">
                     <Users className="w-4 h-4 text-slate-400" />
@@ -113,7 +126,7 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                 </div>
               </div>
 
-              <div className={`mt-6 p-4 rounded-2xl ${category.lightColor} border border-dashed border-slate-200 flex items-center justify-between gap-4 transition-colors group-hover:border-indigo-200`}>
+              <div className={`mt-4 p-4 rounded-2xl ${category.lightColor} border border-dashed border-slate-200 flex items-center justify-between gap-4 transition-colors group-hover:border-indigo-200`}>
                 <div className="flex items-center gap-3">
                   <div className={`p-2 rounded-lg bg-white ${category.textColor} shadow-sm`}>
                     <Accessibility className="w-4 h-4" />
