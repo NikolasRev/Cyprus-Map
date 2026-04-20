@@ -29,11 +29,11 @@ const translations = {
         lightColor: "bg-orange-50",
         textColor: "text-orange-700",
         amounts: {
-          single: "€20,000",
-          couple: "€30,000",
-          family3: "€35,000",
-          family4: "€40,000",
-          family5: "€55,000",
+          single: "€35,000",
+          couple: "€45,000",
+          family3: "€50,000",
+          family4: "€60,000",
+          family5: "€70,000",
         }
       },
       b2: {
@@ -43,11 +43,11 @@ const translations = {
         lightColor: "bg-purple-50",
         textColor: "text-purple-700",
         amounts: {
-          single: "€35,000",
-          couple: "€45,000",
-          family3: "€50,000",
-          family4: "€60,000",
-          family5: "€70,000",
+          single: "€40,000",
+          couple: "€55,000",
+          family3: "€65,000",
+          family4: "€70,000",
+          family5: "€80,000",
         }
       },
       b3: {
@@ -57,11 +57,11 @@ const translations = {
         lightColor: "bg-amber-50",
         textColor: "text-amber-700",
         amounts: {
-          single: "€40,000",
-          couple: "€55,000",
-          family3: "€65,000",
-          family4: "€70,000",
-          family5: "€80,000",
+          single: "€55,000",
+          couple: "€70,000",
+          family3: "€85,000",
+          family4: "€95,000",
+          family5: "€105,000",
         }
       }
     },
@@ -93,11 +93,11 @@ const translations = {
         lightColor: "bg-orange-50",
         textColor: "text-orange-700",
         amounts: {
-          single: "€20,000",
-          couple: "€30,000",
-          family3: "€35,000",
-          family4: "€40,000",
-          family5: "€55,000",
+          single: "€35,000",
+          couple: "€45,000",
+          family3: "€50,000",
+          family4: "€60,000",
+          family5: "€70,000",
         }
       },
       b2: {
@@ -107,11 +107,11 @@ const translations = {
         lightColor: "bg-purple-50",
         textColor: "text-purple-700",
         amounts: {
-          single: "€35,000",
-          couple: "€45,000",
-          family3: "€50,000",
-          family4: "€60,000",
-          family5: "€70,000",
+          single: "€40,000",
+          couple: "€55,000",
+          family3: "€65,000",
+          family4: "€70,000",
+          family5: "€80,000",
         }
       },
       b3: {
@@ -121,11 +121,11 @@ const translations = {
         lightColor: "bg-amber-50",
         textColor: "text-amber-700",
         amounts: {
-          single: "€40,000",
-          couple: "€55,000",
-          family3: "€65,000",
-          family4: "€70,000",
-          family5: "€80,000",
+          single: "€55,000",
+          couple: "€70,000",
+          family3: "€85,000",
+          family4: "€95,000",
+          family5: "€105,000",
         }
       }
     },
