@@ -72,7 +72,7 @@ const translations = {
       single: "Single Person",
       couple: "Couple",
       youngCouple: "Young Couple (At least one member < 41)",
-      family3: "Family of 3",
+      family3: "Family with Children (Incl. Single-parent)",
       family4: "Family of 4",
       family5: "Family of 5+",
     }
@@ -140,7 +140,7 @@ const translations = {
       single: "Μονήρες Άτομο",
       couple: "Ζεύγος",
       youngCouple: "Νεαρό Ζεύγος (τουλάχιστον ένα μέλος < 41)",
-      family3: "Οικογένεια 3 ατόμων",
+      family3: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
       family4: "Οικογένεια 4 ατόμων",
       family5: "Οικογένεια 5+ ατόμων",
     }
@@ -155,7 +155,6 @@ const Index = () => {
     <div className="min-h-screen bg-[#fafbfc] text-slate-900 font-sans selection:bg-indigo-100 selection:text-indigo-900 overflow-x-hidden">
       <LanguageSwitcher currentLang={lang} onLanguageChange={setLang} />
 
-      {/* Decorative background elements */}
       <div className="fixed -top-24 -left-24 w-96 h-96 bg-indigo-50 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse pointer-events-none" />
       <div className="fixed top-1/2 -right-32 w-80 h-80 bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse delay-700 pointer-events-none" />
 
@@ -189,7 +188,6 @@ const Index = () => {
           <FinancialAssistance t={t as any} />
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
-            {/* Disclaimer Section */}
             <div className="space-y-4 p-6 rounded-3xl bg-red-50/50 border border-red-100 backdrop-blur-sm">
               <div className="flex items-center gap-3 text-red-600">
                 <AlertCircle className="w-5 h-5" />
@@ -200,7 +198,6 @@ const Index = () => {
               </p>
             </div>
 
-            {/* Official Source Section */}
             <div className="space-y-4 p-6 rounded-3xl bg-indigo-50/50 border border-indigo-100 backdrop-blur-sm">
               <div className="flex items-center gap-3 text-indigo-700">
                 <Info className="w-5 h-5" />
