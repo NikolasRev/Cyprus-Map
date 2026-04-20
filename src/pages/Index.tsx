@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Map as MapIcon, ExternalLink, AlertCircle, Info } from "lucide-react";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import FinancialAssistance from "@/components/FinancialAssistance";
 
 type Language = "en" | "el";
 
@@ -16,6 +17,61 @@ const translations = {
     sourceTitle: "Official Source & Guidelines",
     sourceText: "For official documents, income criteria, and application forms, visit the Ministry of Interior website:",
     sourceButton: "Visit Ministry of Interior Website",
+    aidTitle: "Financial Assistance Amounts",
+    aidSubTitle: "Grants are based on the area category and household size.",
+    disabilityBonus: "Additional allowance for Persons with Disabilities",
+    disabilityAmount: "+ €10,000",
+    categories: {
+      b1: {
+        title: "Category B1",
+        subtitle: "Disadvantaged Areas",
+        color: "bg-orange-500",
+        lightColor: "bg-orange-50",
+        textColor: "text-orange-700",
+        amounts: {
+          single: "€20,000",
+          couple: "€30,000",
+          family3: "€35,000",
+          family4: "€40,000",
+          family5: "€55,000",
+        }
+      },
+      b2: {
+        title: "Category B2",
+        subtitle: "Mountainous & Remote Areas",
+        color: "bg-purple-500",
+        lightColor: "bg-purple-50",
+        textColor: "text-purple-700",
+        amounts: {
+          single: "€35,000",
+          couple: "€45,000",
+          family3: "€50,000",
+          family4: "€60,000",
+          family5: "€70,000",
+        }
+      },
+      b3: {
+        title: "Category B3",
+        subtitle: "Very Mountainous Areas",
+        color: "bg-amber-400",
+        lightColor: "bg-amber-50",
+        textColor: "text-amber-700",
+        amounts: {
+          single: "€40,000",
+          couple: "€55,000",
+          family3: "€65,000",
+          family4: "€70,000",
+          family5: "€80,000",
+        }
+      }
+    },
+    householdTypes: {
+      single: "Single Person",
+      couple: "Couple",
+      family3: "Family of 3",
+      family4: "Family of 4",
+      family5: "Family of 5+",
+    }
   },
   el: {
     title: "Στεγαστικό Σχέδιο Κυβέρνησης",
@@ -25,6 +81,61 @@ const translations = {
     sourceTitle: "Επίσημη Πηγή & Οδηγίες",
     sourceText: "Για επίσημα έγγραφα, εισοδηματικά κριτήρια και έντυπα αίτησης, επισκεφθείτε την ιστοσελίδα του Υπουργείου Εσωτερικών:",
     sourceButton: "Επισκεφθείτε την Ιστοσελίδα του Υπουργείου Εσωτερικών",
+    aidTitle: "Ποσά Οικονομικής Βοήθειας",
+    aidSubTitle: "Οι χορηγίες βασίζονται στην κατηγορία της περιοχής και το μέγεθος του νοικοκυριού.",
+    disabilityBonus: "Πρόσθετη βοήθεια για Άτομα με Αναπηρία",
+    disabilityAmount: "+ €10,000",
+    categories: {
+      b1: {
+        title: "Κατηγορία Β1",
+        subtitle: "Μειονεκτικές Περιοχές",
+        color: "bg-orange-500",
+        lightColor: "bg-orange-50",
+        textColor: "text-orange-700",
+        amounts: {
+          single: "€20,000",
+          couple: "€30,000",
+          family3: "€35,000",
+          family4: "€40,000",
+          family5: "€55,000",
+        }
+      },
+      b2: {
+        title: "Κατηγορία Β2",
+        subtitle: "Ορεινές και Απομακρυσμένες Περιοχές",
+        color: "bg-purple-500",
+        lightColor: "bg-purple-50",
+        textColor: "text-purple-700",
+        amounts: {
+          single: "€35,000",
+          couple: "€45,000",
+          family3: "€50,000",
+          family4: "€60,000",
+          family5: "€70,000",
+        }
+      },
+      b3: {
+        title: "Κατηγορία Β3",
+        subtitle: "Εξόχως Ορεινές Περιοχές",
+        color: "bg-amber-400",
+        lightColor: "bg-amber-50",
+        textColor: "text-amber-700",
+        amounts: {
+          single: "€40,000",
+          couple: "€55,000",
+          family3: "€65,000",
+          family4: "€70,000",
+          family5: "€80,000",
+        }
+      }
+    },
+    householdTypes: {
+      single: "Μονήρες Άτομο",
+      couple: "Ζεύγος",
+      family3: "Οικογένεια 3 ατόμων",
+      family4: "Οικογένεια 4 ατόμων",
+      family5: "Οικογένεια 5+ ατόμων",
+    }
   }
 };
 
@@ -66,6 +177,8 @@ const Index = () => {
               />
             </div>
           </Card>
+
+          <FinancialAssistance t={t as any} />
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
             {/* Disclaimer Section */}
