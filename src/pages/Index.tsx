@@ -78,7 +78,7 @@ const translations = {
       family: "Family with Children (Incl. Single-parent)",
       youngFamily: "Young Family with Children (At least one member < 41)",
       family4: "Family of 4",
-      family5: "Family of 5+",
+      family5: "Family of 6 (Incl. Single-parent)",
     }
   },
   el: {
@@ -150,7 +150,7 @@ const translations = {
       family: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
       youngFamily: "Νεαρή Οικ. με Τέκνα (τουλάχιστον ένα μέλος < 41)",
       family4: "Οικογένεια 4 ατόμων",
-      family5: "Οικογένεια 5+ ατόμων",
+      family5: "Οικογένεια 6 ατόμων (Περιλαμβ. Μονογονεϊκής)",
     }
   }
 };
