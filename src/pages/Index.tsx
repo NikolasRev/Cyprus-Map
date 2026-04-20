@@ -35,6 +35,7 @@ const translations = {
           family: "€35,000",
           youngFamily: "€50,000",
           family5: "€55,000",
+          family7: "€60,000",
         }
       },
       b2: {
@@ -50,6 +51,7 @@ const translations = {
           family: "€40,000",
           youngFamily: "€55,000",
           family5: "€60,000",
+          family7: "€65,000",
         }
       },
       b3: {
@@ -65,6 +67,7 @@ const translations = {
           family: "€50,000",
           youngFamily: "€65,000",
           family5: "€70,000",
+          family7: "€75,000",
         }
       }
     },
@@ -75,6 +78,7 @@ const translations = {
       family: "Family with Children (Incl. Single-parent)",
       youngFamily: "Young Family with Children (At least one member < 41)",
       family5: "Family of 6 (Incl. Single-parent)",
+      family7: "Family of 7+ (Incl. Single-parent)",
     }
   },
   el: {
@@ -103,6 +107,7 @@ const translations = {
           family: "€35,000",
           youngFamily: "€50,000",
           family5: "€55,000",
+          family7: "€60,000",
         }
       },
       b2: {
@@ -118,6 +123,7 @@ const translations = {
           family: "€40,000",
           youngFamily: "€55,000",
           family5: "€60,000",
+          family7: "€65,000",
         }
       },
       b3: {
@@ -133,6 +139,7 @@ const translations = {
           family: "€50,000",
           youngFamily: "€65,000",
           family5: "€70,000",
+          family7: "€75,000",
         }
       }
     },
@@ -143,6 +150,7 @@ const translations = {
       family: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
       youngFamily: "Νεαρή Οικ. με Τέκνα (τουλάχιστον ένα μέλος < 41)",
       family5: "Οικογένεια 6 ατόμων (Περιλαμβ. Μονογονεϊκής)",
+      family7: "Οικογένεια 7+ ατόμων (Περιλαμβ. Μονογονεϊκής)",
     }
   }
 };
