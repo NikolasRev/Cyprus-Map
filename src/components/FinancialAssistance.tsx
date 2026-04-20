@@ -16,7 +16,6 @@ interface CategoryData {
     youngCouple: string;
     family: string;
     youngFamily: string;
-    family4: string;
     family5: string;
   };
 }
@@ -38,7 +37,6 @@ interface FinancialAssistanceProps {
       youngCouple: string;
       family: string;
       youngFamily: string;
-      family4: string;
       family5: string;
     };
   };
@@ -120,14 +118,6 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                     <span className={`text-xs font-bold ${category.textColor}`}>{t.householdTypes.youngFamily}</span>
                   </div>
                   <span className={`text-sm font-black ${category.textColor}`}>{category.amounts.youngFamily}</span>
-                </div>
-
-                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-2.5">
-                    <Users className="w-3.5 h-3.5 text-slate-400" />
-                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.family4}</span>
-                  </div>
-                  <span className="text-sm font-bold text-slate-900">{category.amounts.family4}</span>
                 </div>
 
                 <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
