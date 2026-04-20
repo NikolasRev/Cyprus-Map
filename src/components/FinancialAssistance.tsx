@@ -1,6 +1,8 @@
+"use client";
+
 import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Users, User, Wallet, Accessibility, Sparkles } from "lucide-react";
+import { Users, User, Wallet, Accessibility, Sparkles, Baby } from "lucide-react";
 
 interface CategoryData {
   title: string;
@@ -12,7 +14,8 @@ interface CategoryData {
     single: string;
     couple: string;
     youngCouple: string;
-    family3: string;
+    family: string;
+    youngFamily: string;
     family4: string;
     family5: string;
   };
@@ -33,7 +36,8 @@ interface FinancialAssistanceProps {
       single: string;
       couple: string;
       youngCouple: string;
-      family3: string;
+      family: string;
+      youngFamily: string;
       family4: string;
       family5: string;
     };
@@ -76,66 +80,75 @@ const FinancialAssistance: React.FC<FinancialAssistanceProps> = ({ t }) => {
                 </div>
               </div>
             </CardHeader>
-            <CardContent className="space-y-4 flex-grow">
-              <div className="space-y-2">
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-3">
-                    <User className="w-4 h-4 text-slate-400" />
-                    <span className="text-sm font-medium text-slate-600">{t.householdTypes.single}</span>
+            <CardContent className="space-y-3 flex-grow">
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
+                  <div className="flex items-center gap-2.5">
+                    <User className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.single}</span>
                   </div>
-                  <span className="font-bold text-slate-900">{category.amounts.single}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.single}</span>
                 </div>
                 
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-3">
-                    <Users className="w-4 h-4 text-slate-400" />
-                    <span className="text-sm font-medium text-slate-600">{t.householdTypes.couple}</span>
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
+                  <div className="flex items-center gap-2.5">
+                    <Users className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.couple}</span>
                   </div>
-                  <span className="font-bold text-slate-900">{category.amounts.couple}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.couple}</span>
                 </div>
 
-                {/* Young Couple Highlight */}
-                <div className={`flex items-center justify-between p-3 rounded-2xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.02]`}>
-                  <div className="flex items-center gap-3">
-                    <Sparkles className={`w-4 h-4 ${category.textColor}`} />
-                    <span className={`text-sm font-bold ${category.textColor}`}>{t.householdTypes.youngCouple}</span>
+                <div className={`flex items-center justify-between p-2.5 rounded-xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.01]`}>
+                  <div className="flex items-center gap-2.5">
+                    <Sparkles className={`w-3.5 h-3.5 ${category.textColor}`} />
+                    <span className={`text-xs font-bold ${category.textColor}`}>{t.householdTypes.youngCouple}</span>
                   </div>
-                  <span className={`font-black ${category.textColor}`}>{category.amounts.youngCouple}</span>
+                  <span className={`text-sm font-black ${category.textColor}`}>{category.amounts.youngCouple}</span>
                 </div>
 
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-3">
-                    <Users className="w-4 h-4 text-slate-400" />
-                    <span className="text-sm font-medium text-slate-600">{t.householdTypes.family3}</span>
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
+                  <div className="flex items-center gap-2.5">
+                    <Users className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.family}</span>
                   </div>
-                  <span className="font-bold text-slate-900">{category.amounts.family3}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.family}</span>
                 </div>
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-3">
-                    <Users className="w-4 h-4 text-slate-400" />
-                    <span className="text-sm font-medium text-slate-600">{t.householdTypes.family4}</span>
+
+                <div className={`flex items-center justify-between p-2.5 rounded-xl ${category.lightColor} border border-indigo-100 shadow-sm transition-all group-hover:scale-[1.01]`}>
+                  <div className="flex items-center gap-2.5">
+                    <Baby className={`w-3.5 h-3.5 ${category.textColor}`} />
+                    <span className={`text-xs font-bold ${category.textColor}`}>{t.householdTypes.youngFamily}</span>
                   </div>
-                  <span className="font-bold text-slate-900">{category.amounts.family4}</span>
+                  <span className={`text-sm font-black ${category.textColor}`}>{category.amounts.youngFamily}</span>
                 </div>
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
-                  <div className="flex items-center gap-3">
-                    <Users className="w-4 h-4 text-slate-400" />
-                    <span className="text-sm font-medium text-slate-600">{t.householdTypes.family5}</span>
+
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
+                  <div className="flex items-center gap-2.5">
+                    <Users className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.family4}</span>
                   </div>
-                  <span className="font-bold text-slate-900">{category.amounts.family5}</span>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.family4}</span>
+                </div>
+
+                <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 transition-colors group-hover:bg-indigo-50/30">
+                  <div className="flex items-center gap-2.5">
+                    <Users className="w-3.5 h-3.5 text-slate-400" />
+                    <span className="text-xs font-medium text-slate-600">{t.householdTypes.family5}</span>
+                  </div>
+                  <span className="text-sm font-bold text-slate-900">{category.amounts.family5}</span>
                 </div>
               </div>
 
-              <div className={`mt-4 p-4 rounded-2xl ${category.lightColor} border border-dashed border-slate-200 flex items-center justify-between gap-4 transition-colors group-hover:border-indigo-200`}>
-                <div className="flex items-center gap-3">
-                  <div className={`p-2 rounded-lg bg-white ${category.textColor} shadow-sm`}>
-                    <Accessibility className="w-4 h-4" />
+              <div className={`mt-3 p-3 rounded-xl ${category.lightColor} border border-dashed border-slate-200 flex items-center justify-between gap-3 transition-colors group-hover:border-indigo-200`}>
+                <div className="flex items-center gap-2.5">
+                  <div className={`p-1.5 rounded-lg bg-white ${category.textColor} shadow-sm`}>
+                    <Accessibility className="w-3.5 h-3.5" />
                   </div>
-                  <span className="text-xs font-semibold leading-tight text-slate-700">
+                  <span className="text-[10px] font-semibold leading-tight text-slate-700 max-w-[120px]">
                     {t.disabilityBonus}
                   </span>
                 </div>
-                <span className={`font-bold whitespace-nowrap ${category.textColor}`}>
+                <span className={`text-xs font-bold whitespace-nowrap ${category.textColor}`}>
                   {t.disabilityAmount}
                 </span>
               </div>

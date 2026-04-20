@@ -32,7 +32,8 @@ const translations = {
           single: "€20,000",
           couple: "€30,000",
           youngCouple: "€45,000",
-          family3: "€35,000",
+          family: "€35,000",
+          youngFamily: "€50,000",
           family4: "€40,000",
           family5: "€55,000",
         }
@@ -47,7 +48,8 @@ const translations = {
           single: "€25,000",
           couple: "€35,000",
           youngCouple: "€50,000",
-          family3: "€40,000",
+          family: "€40,000",
+          youngFamily: "€55,000",
           family4: "€50,000",
           family5: "€60,000",
         }
@@ -62,7 +64,8 @@ const translations = {
           single: "€35,000",
           couple: "€45,000",
           youngCouple: "€60,000",
-          family3: "€50,000",
+          family: "€50,000",
+          youngFamily: "€65,000",
           family4: "€60,000",
           family5: "€70,000",
         }
@@ -72,7 +75,8 @@ const translations = {
       single: "Single Person",
       couple: "Couple",
       youngCouple: "Young Couple (At least one member < 41)",
-      family3: "Family with Children (Incl. Single-parent)",
+      family: "Family with Children (Incl. Single-parent)",
+      youngFamily: "Young Family with Children (At least one member < 41)",
       family4: "Family of 4",
       family5: "Family of 5+",
     }
@@ -100,7 +104,8 @@ const translations = {
           single: "€20,000",
           couple: "€30,000",
           youngCouple: "€45,000",
-          family3: "€35,000",
+          family: "€35,000",
+          youngFamily: "€50,000",
           family4: "€40,000",
           family5: "€55,000",
         }
@@ -115,7 +120,8 @@ const translations = {
           single: "€25,000",
           couple: "€35,000",
           youngCouple: "€50,000",
-          family3: "€40,000",
+          family: "€40,000",
+          youngFamily: "€55,000",
           family4: "€50,000",
           family5: "€60,000",
         }
@@ -130,7 +136,8 @@ const translations = {
           single: "€35,000",
           couple: "€45,000",
           youngCouple: "€60,000",
-          family3: "€50,000",
+          family: "€50,000",
+          youngFamily: "€65,000",
           family4: "€60,000",
           family5: "€70,000",
         }
@@ -140,7 +147,8 @@ const translations = {
       single: "Μονήρες Άτομο",
       couple: "Ζεύγος",
       youngCouple: "Νεαρό Ζεύγος (τουλάχιστον ένα μέλος < 41)",
-      family3: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
+      family: "Οικογένεια με Τέκνα (Περιλαμβ. Μονογονεϊκής)",
+      youngFamily: "Νεαρή Οικ. με Τέκνα (τουλάχιστον ένα μέλος < 41)",
       family4: "Οικογένεια 4 ατόμων",
       family5: "Οικογένεια 5+ ατόμων",
     }
